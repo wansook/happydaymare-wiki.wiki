@@ -1,3 +1,5 @@
+[한국어](https://github.com/wansook/happydaymare-wiki/wiki/Home) | [English](https://github.com/wansook/happydaymare-wiki/wiki/Home-EN)
+
 # HappyDaymare Wiki
 
 HappyDaymare의 게임과 세계관을 소개하는 공식 위키입니다.
