@@ -3,13 +3,19 @@
   "collectionId": "36dae08f-5c53-42d2-a5b4-47bc1adf868b",
   "pages": {
     "8341752b-3a66-4812-b5ce-6ea3d1cfe42f": "Ainsoph-8341752b-3a66-4812-b5ce-6ea3d1cfe42f",
+    "ded17649-7efd-4da3-b24c-04e660a57ee2": "세계관-ded17649-7efd-4da3-b24c-04e660a57ee2",
+    "02be848c-e63a-4459-b208-c988ddf90b1b": "고등-에테르-연구팀---EART-02be848c-e63a-4459-b208-c988ddf90b1b",
+    "7d46326b-f64f-41a6-885c-60b770e5a7ac": "성계-7d46326b-f64f-41a6-885c-60b770e5a7ac",
     "823dabcc-dcb7-42bf-b630-e84f1aaf49f2": "연혁-823dabcc-dcb7-42bf-b630-e84f1aaf49f2"
   },
   "files": {
     "Ainsoph-8341752b-3a66-4812-b5ce-6ea3d1cfe42f.md": "4bd9c245e00df624bf5c329a438bc4ebbf1153548548c158724440b81bfd806e",
-    "연혁-823dabcc-dcb7-42bf-b630-e84f1aaf49f2.md": "251d6560f2f385c18b56710d25b562c8f94dac8ae684a0495c2700cdd2030a74",
-    "Home.md": "182cff3f8859bc09736d6ed2b49bfc5f8c2cf099aca7d39d2f681aeb23839cc4",
-    "_Sidebar.md": "90cc445fbe83ea16ab86c863a2e99cfa7227128ba9514140fe55cba4ab9ef834",
+    "세계관-ded17649-7efd-4da3-b24c-04e660a57ee2.md": "3e0b23439df0df7b6d5cb075255afd058489455c4acdd8779dd6cd0aba9faac7",
+    "고등-에테르-연구팀---EART-02be848c-e63a-4459-b208-c988ddf90b1b.md": "bb499722adea0f98eda8f88a610f292833b2637586bc47acdef2a8515a744aa9",
+    "성계-7d46326b-f64f-41a6-885c-60b770e5a7ac.md": "37f0d83688d5d510212212551368a9bef33703e0f309cc4b0cfdc9ea72be7e92",
+    "연혁-823dabcc-dcb7-42bf-b630-e84f1aaf49f2.md": "94dc4d949b44cf098e57930e22cc3693f6419bea345e75ba263eab04ea1974c7",
+    "Home.md": "b616f697716f27166157090c737f822ad0627c12d6e60e5fefac8d18c88e180a",
+    "_Sidebar.md": "3788d9efbe3ce6b232a3d42fa3ef04a229dccd7115157295c824663ee4dd6d9b",
     "_Footer.md": "4e9893008faace1d42687c8d87bdd790c2d0a4321c30f4edbb03800cb6d50b63"
   }
 }
