@@ -73,8 +73,6 @@
 
 * Clashes over security jurisdictions lead to limited wars, while defense companies increasingly consolidate their ties within individual system regions.
 * Differences in bloc doctrine become entrenched: conventional warfare in the core defense region, maneuver warfare in the frontier strike region, and convoy warfare in the industrial and logistics region.
-* The Federation attempts to restore a unified doctrine, but political compromises limit the outcome to partial standardization.
-* During this period, the AA-1 moves into reserve service, while the AA-2 becomes widely adopted as the main multipurpose combat unit.
 * The shipbuilding cluster in System 41, `Changlam`, drafts common hull specifications, laying the groundwork for the standardization of subsequent ship classes.
 
 ### 2272
@@ -92,8 +90,7 @@
 
 ### 2284
 
-* Under EART's leadership, second-generation E.B.M. calibration algorithms are established, improving stability during short-duration operation aboard large vessels only.
-* Operating-time limits, recharging demands, and communications interference remain unresolved, so adoption in mass-produced models is deferred.
+* Under EART's leadership, second-generation E.B.M. calibration algorithms are established.
 * A forward observation station in System 58, `Eridanus-35`, accumulates logs of anomalous gravitational tides for use in calibrating long-range leaps.
 
 ### 2289 (First Half)
@@ -106,7 +103,7 @@
 
 * Administrative AI begins exhibiting anomalies in System 34, Antioch.
 * The anomalies spread through closed military networks, and freeze measures (E38) take effect.
-* Bloc-specific modifications of common hulls—the AA-5, Cheongryong class, and Hermes class—are adopted as standards for full-scale war.
+* Bloc-specific modifications of common hulls—the AA-5, Qīnglóng class, and Hermes class—are adopted as standards for full-scale war.
 * Numerous cases of advanced combat AI derangement are reported, making fleet-level AI reset rotations mandatory.
 
 ### 2290
