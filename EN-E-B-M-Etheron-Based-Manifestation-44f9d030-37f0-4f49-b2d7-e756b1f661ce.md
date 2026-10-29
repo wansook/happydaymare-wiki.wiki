@@ -1,4 +1,4 @@
-[한국어](https://github.com/wansook/happydaymare-wiki/wiki/E-B-M-Etheron-Based-Manifestation-44f9d030-37f0-4f49-b2d7-e756b1f661ce) | [English](https://github.com/wansook/happydaymare-wiki/wiki/EN-E-B-M-Etheron-Based-Manifestation-44f9d030-37f0-4f49-b2d7-e756b1f661ce)
+[한국어](https://github.com/wansook/happydaymare-wiki/wiki/E-B-M-Etheron-Based-Manifestation-44f9d030-37f0-4f49-b2d7-e756b1f661ce) | [English](https://github.com/wansook/happydaymare-wiki/wiki/EN-E-B-M-Etheron-Based-Manifestation-44f9d030-37f0-4f49-b2d7-e756b1f661ce) | [日本語](https://github.com/wansook/happydaymare-wiki/wiki/JA-E-B-M-Etheron-Based-Manifestation-44f9d030-37f0-4f49-b2d7-e756b1f661ce) | [简体中文](https://github.com/wansook/happydaymare-wiki/wiki/ZH-E-B-M-Etheron-Based-Manifestation-44f9d030-37f0-4f49-b2d7-e756b1f661ce)
 
 # E.B.M. (Etheron Based Manifestation)
 

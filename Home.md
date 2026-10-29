@@ -1,4 +1,4 @@
-[한국어](https://github.com/wansook/happydaymare-wiki/wiki/Home) | [English](https://github.com/wansook/happydaymare-wiki/wiki/Home-EN)
+[한국어](https://github.com/wansook/happydaymare-wiki/wiki/Home) | [English](https://github.com/wansook/happydaymare-wiki/wiki/Home-EN) | [日本語](https://github.com/wansook/happydaymare-wiki/wiki/Home-JA) | [简体中文](https://github.com/wansook/happydaymare-wiki/wiki/Home-ZH)
 
 # HappyDaymare Wiki
 

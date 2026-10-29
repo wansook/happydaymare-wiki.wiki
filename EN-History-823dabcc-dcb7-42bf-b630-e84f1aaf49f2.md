@@ -1,4 +1,4 @@
-[한국어](https://github.com/wansook/happydaymare-wiki/wiki/%EC%97%B0%ED%98%81-823dabcc-dcb7-42bf-b630-e84f1aaf49f2) | [English](https://github.com/wansook/happydaymare-wiki/wiki/EN-History-823dabcc-dcb7-42bf-b630-e84f1aaf49f2)
+[한국어](https://github.com/wansook/happydaymare-wiki/wiki/%EC%97%B0%ED%98%81-823dabcc-dcb7-42bf-b630-e84f1aaf49f2) | [English](https://github.com/wansook/happydaymare-wiki/wiki/EN-History-823dabcc-dcb7-42bf-b630-e84f1aaf49f2) | [日本語](https://github.com/wansook/happydaymare-wiki/wiki/JA-%E6%B2%BF%E9%9D%A9-823dabcc-dcb7-42bf-b630-e84f1aaf49f2) | [简体中文](https://github.com/wansook/happydaymare-wiki/wiki/ZH-%E5%8E%86%E5%8F%B2-823dabcc-dcb7-42bf-b630-e84f1aaf49f2)
 
 # History
 
