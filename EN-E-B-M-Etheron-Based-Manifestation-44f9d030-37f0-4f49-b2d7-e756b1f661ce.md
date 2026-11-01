@@ -2,51 +2,36 @@
 
 # E.B.M. (Etheron Based Manifestation)
 
-# E.B.M. (Etheron Based Manifestation)
+## Overview and Physical Principles
 
-| Item                        | Details                                                                                                      |
-| :-------------------------- | :----------------------------------------------------------------------------------------------------------- |
-| Official name               | Etheron Based Manifestation (E.B.M.)                                                                         |
-| Classification              | Nonstandard physics applications / equipment for controlling local physical phenomena                        |
-| Developer                   | Aetherion Systems (Aetherion Manifestation Tech division)                                                    |
-| Demonstration and operation | Ether Advanced Research Team (EART) and Federation-designated technical detachments                          |
-| Technology maturity         | Prototype / Early Operational                                                                                |
-| Primary platforms           | Large vessels, including Hatherack-class assault ships (Bardo and Pharos) and Astraea-class assault carriers |
+E.B.M. (Etheron Based Manifestation) collectively refers to a group of next-generation, nonstandard physics technologies that compress subatomic Etheron particles to ultrahigh density and align their phases at superconducting interfaces, inducing changes to physical laws and extraction of free energy within a limited region of space. Whereas conventional particle accelerators or high-energy force-field generators form mechanical barriers proportional to the power supplied, E.B.M. forcibly excites the Ether potential latent in the vacuum ground state, temporarily reconfiguring the boundary conditions of local spacetime.
 
-***
+Rather than entirely overturning the macroscopic framework of standard thermodynamics and conservation laws, the technology works through an exceptionally precise synchronization mechanism that borrows energy from microscopic phase space and converts it into macroscopic phenomena. Activation therefore causes abrupt, enormous entropy displacement and energy inflows and outflows. Stable control requires extremely sophisticated platform design and demanding engineering provisions.
 
-## 1. Overview and Principles
+## Tactical Functions and Manifestation Patterns
 
-E.B.M. (Etheron Based Manifestation) is the collective name for a group of next-generation experimental technologies that compress and align Etheron microparticles at high concentrations. This allows Ether energy to be released and manipulated locally, producing alterations to physical laws and generating phenomena within a limited area.
+At the current technological level, tactical manifestations with verified stable control fall into three categories: local shield reinforcement, kinetic-projectile trajectory distortion, and ultrabrief spatial phase-disruption barriers. Rather than maintaining permanent protected zones, these functions deploy for extremely short intervals at the moment a lethal threat arrives, focusing on neutralizing the enemy's decisive means of attack.
 
-This advanced technology draws on a form of "free energy" within the framework of standard physics, including thermodynamics and conservation laws, and converts it into macroscopic phenomena. Its operation involves enormous energy flows, imposing exceptionally demanding engineering requirements on the platforms that must accommodate them.
+Local shield reinforcement instantaneously forms a high-density Ether phase barrier over a particular vulnerable or heavily targeted section outside the hull. On encountering an incoming high-output energy beam or high-density plasma fire, the barrier's Etheron lattice forcibly shifts the hostile energy's phase, rapidly scattering its thermodynamic energy into surrounding space. This provides protection far beyond the limits of conventional force-field generators.
 
-***
+Kinetic-projectile trajectory distortion is a guidance technique that refracts the paths of mass rounds and high-speed solid projectiles approaching friendly ships. Immediately before impact, it subtly twists the local gravitational gradient and spacetime vectors around a projectile, redirecting its axis of motion to neutralize penetration or guide it past the hull surface. It has particular tactical value against large-caliber armor-piercing rounds that exceed the physical limits of armor materials.
 
-## 2. Tactical Manifestation Capabilities (Current Technology)
+An ultrabrief spatial phase-disruption barrier projects a temporary phase discontinuity across an enemy ship's close-assault path or the expected line of fire of its main guns. It can instantaneously disrupt an enemy craft's thrust vector and force it off course, or momentarily break the continuity of sustained direct fire, creating a tactical window to avoid a lethal hit in ship-to-ship combat.
 
-At the current demonstration stage, only the following three capabilities have been shown to manifest reliably and be usable tactically.
+## Engineering Limits and Operational Constraints
 
-* **Brief local shield reinforcement:** Creates a high-density Ether defensive field far stronger than conventional energy force fields, blocking concentrated enemy fire.
-* **Small-scale projectile trajectory distortion:** Deflects the trajectories of incoming kinetic rounds and other solid projectiles, neutralizing their impact pattern.
-* **Extremely brief spatial disruption barriers:** Temporarily distorts local spatial phase, momentarily blocking enemy assault routes or primary lines of fire.
+E.B.M. is not a continuously operating defensive system like a conventional energy shield; it entails strict physical costs and severe engineering constraints. Because manifestation itself depends on manipulating local entropy, extreme thermal loads and phase back-reactions concentrate across the entire system as soon as the device activates.
 
-***
+The most serious constraint is the thermodynamic limit on heat dissipation. Enormous radiators and large-scale forced coolant-ejection systems are essential to handle the astronomical internal waste heat generated during activation. Each activation is consequently limited to an ultrashort interval of a few seconds. After deploying a barrier once, substantial cooldown is required to cool the core and restore superconductivity.
 
-## 3. Engineering Constraints and Limitations (Hard Science Fiction Constraints)
+Broadband phase-interference waves emitted during high-density Etheron alignment also generate severe self-disruptive noise in friendly tactical networks. While E.B.M. is active, the ship's radar, lidar, and long-range quantum communications suffer complete signal blackout, while nearby friendly formations' sensors experience severe ghost echoes and noise distortion. Activating the system therefore requires accepting the tactical risk of effectively losing external observation and relying on a preprogrammed trajectory.
 
-E.B.M. is not an all-purpose shield. Its use entails strict thermodynamic costs and physical constraints.
+Furthermore, the huge superconducting magnetic energy storage (SMES) equipment and large power buses needed to sustain the instantaneous output strictly limit the minimum installation platform to large cruisers or larger vessels. Field stability and distortion angles also vary greatly with operators' neural-synchronization proficiency and observer bias, remaining major obstacles to standardized mass production.
 
-* **Restricted to extremely large platforms:** Enormous radiators, massive power buses, and frequent coolant and propellant replenishment are essential to handle the heat and loads generated during manifestation.
-* **No installation on small craft:** Due to these heat-dissipation and power constraints, installation on fighters, armored mobile loaders (AGL), or personal equipment is officially considered impossible at the current technological level.
-* **Friendly sensor and communications interference (self-disruptive noise):** Strong phase noise generated while aligning Etheron at high density causes severe disruption and blackouts in friendly ships' radar, lidar, and communications networks during operation.
-* **Extremely short duration and cooldown requirements:** Continuous operation lasts only an exceedingly brief interval, and each activation imposes a substantial core-cooling and recharging burden.
-* **Variable performance:** Stability fluctuates significantly with local battlefield Ether density and the operator's proficiency in neural synchronization (observer bias).
+## Development History and Major Events
 
-***
+In 2167, an early prototype E.B.M. unit was deployed operationally for the first time to explore the interior of Beryl 66, the vast regular-hexagonal atmospheric structure at Saturn's north pole. An unmanned descent mecha connected to an orbital mothership by an umbilical tether tens of kilometers long descended through Saturn's extreme storm atmosphere and successfully entered Beryl 66's opening. The Etheron concentration data and spacetime-refraction records collected demonstrated the possibility of artificially manipulating Ether phenomena, but all recovered core data was permanently sealed under UNIF-4, the Federation's highest classification.
 
-## 4. History and Development
+The first large-scale demonstration exercise involving the Federation's main fleet in 2171 ended in catastrophe due to technological immaturity. A large E.B.M. coil aboard a battleship exceeded its alignment limit and ran out of control, completely paralyzing the sensor and command-communications networks of the entire fleet during tactical maneuvers. The risk of cascading ship collisions and simultaneous cooling-system overheating caused enormous casualties and material losses. The Federation Technical Committee consequently barred full deployment, froze tactical weaponization of the technology group, and formally abandoned the regular program.
 
-* **2167 — Entry into Beryl 66:** An unmanned probe carrying an early prototype E.B.M. unit successfully enters Beryl 66, the regular hexagonal structure at Saturn's north pole. The recovered observational data is sealed at UNIF-4 (Top Secret).
-* **2171 — First Fleet Demonstration Disaster:** A fleet-level demonstration exercise suffers severe output instability and a complete failure of friendly sensor networks. The Federation Technical Committee classifies E.B.M. as "unsuitable for full deployment; limited operation recommended" and freezes the regular mass-production program.
-* **2284 — Second-Generation Calibration Algorithms:** Under EART's leadership, second-generation E.B.M. calibration algorithms are established by consolidating extensive measurement data, restoring the prospect of installation aboard large special-purpose vessels.
+Related research was subsequently transferred to a top-secret EART black project, where it continued in a limited, covert capacity for more than half a century. In 2284, second-generation calibration algorithms combining decades of deep Beryl 66 measurement logs with neural-synchronization data established a breakthrough: active filtering of phase-interference noise and precise control of core loads.

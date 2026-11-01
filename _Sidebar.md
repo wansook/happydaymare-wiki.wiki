@@ -3,7 +3,14 @@
 ### 한국어
 
 - [Ainsoph](https://github.com/wansook/happydaymare-wiki/wiki/Ainsoph-8341752b-3a66-4812-b5ce-6ea3d1cfe42f)
+  - [함선](https://github.com/wansook/happydaymare-wiki/wiki/%ED%95%A8%EC%84%A0-b9dbff78-1073-44d3-97af-8c55d12a3fbb)
+    - [해더락급 강습함 (Haderach-class CAV)](https://github.com/wansook/happydaymare-wiki/wiki/%ED%95%B4%EB%8D%94%EB%9D%BD%EA%B8%89-%EA%B0%95%EC%8A%B5%ED%95%A8-Haderach-class-CAV-04f7b6ce-4f06-4fb2-9c92-d263b415b420)
+  - [기체](https://github.com/wansook/happydaymare-wiki/wiki/%EA%B8%B0%EC%B2%B4-c838bcb1-51af-4ae5-8127-a12d508fa243)
+    - [AA-5 Warden](https://github.com/wansook/happydaymare-wiki/wiki/AA-5-Warden-2f42a4d2-c228-4975-908c-f22993a6d22a)
+  - [코락스 (Corax)](https://github.com/wansook/happydaymare-wiki/wiki/%EC%BD%94%EB%9D%BD%EC%8A%A4-Corax-e13a76e9-0ba8-4409-8b8f-eb4e7f056f38)
   - [세계관](https://github.com/wansook/happydaymare-wiki/wiki/%EC%84%B8%EA%B3%84%EA%B4%80-ded17649-7efd-4da3-b24c-04e660a57ee2)
+    - [기타](https://github.com/wansook/happydaymare-wiki/wiki/%EA%B8%B0%ED%83%80-2d39af54-b456-4609-879b-dcdf907008da)
+    - [범인류연방우주군 (Human Federation Forces)](https://github.com/wansook/happydaymare-wiki/wiki/%EB%B2%94%EC%9D%B8%EB%A5%98%EC%97%B0%EB%B0%A9%EC%9A%B0%EC%A3%BC%EA%B5%B0-Human-Federation-Forces-8de0c097-e9f2-427b-8bcb-be2561020fae)
     - [E.B.M. (Etheron Based Manifestation)](https://github.com/wansook/happydaymare-wiki/wiki/E-B-M-Etheron-Based-Manifestation-44f9d030-37f0-4f49-b2d7-e756b1f661ce)
     - [UN-INF(UNIF)](https://github.com/wansook/happydaymare-wiki/wiki/UN-INF-UNIF-0f97d431-9fae-4384-93be-03b23f78f3a4)
     - [고등 에테르 연구팀 - EART](https://github.com/wansook/happydaymare-wiki/wiki/%EA%B3%A0%EB%93%B1-%EC%97%90%ED%85%8C%EB%A5%B4-%EC%97%B0%EA%B5%AC%ED%8C%80---EART-02be848c-e63a-4459-b208-c988ddf90b1b)
@@ -13,7 +20,14 @@
 ### English
 
 - [Ainsoph](https://github.com/wansook/happydaymare-wiki/wiki/EN-Ainsoph-8341752b-3a66-4812-b5ce-6ea3d1cfe42f)
+  - [Ships](https://github.com/wansook/happydaymare-wiki/wiki/EN-Ships-b9dbff78-1073-44d3-97af-8c55d12a3fbb)
+    - [Haderach-class Assault Ship (Haderach-class CAV)](https://github.com/wansook/happydaymare-wiki/wiki/EN-Haderach-class-Assault-Ship-Haderach-class-CAV-04f7b6ce-4f06-4fb2-9c92-d263b415b420)
+  - [Craft](https://github.com/wansook/happydaymare-wiki/wiki/EN-Craft-c838bcb1-51af-4ae5-8127-a12d508fa243)
+    - [AA-5 Warden](https://github.com/wansook/happydaymare-wiki/wiki/EN-AA-5-Warden-2f42a4d2-c228-4975-908c-f22993a6d22a)
+  - [Corax](https://github.com/wansook/happydaymare-wiki/wiki/EN-Corax-e13a76e9-0ba8-4409-8b8f-eb4e7f056f38)
   - [World](https://github.com/wansook/happydaymare-wiki/wiki/EN-World-ded17649-7efd-4da3-b24c-04e660a57ee2)
+    - [Miscellaneous](https://github.com/wansook/happydaymare-wiki/wiki/EN-Miscellaneous-2d39af54-b456-4609-879b-dcdf907008da)
+    - [Human Federation Forces (HFF)](https://github.com/wansook/happydaymare-wiki/wiki/EN-Human-Federation-Forces-HFF-8de0c097-e9f2-427b-8bcb-be2561020fae)
     - [E.B.M. (Etheron Based Manifestation)](https://github.com/wansook/happydaymare-wiki/wiki/EN-E-B-M-Etheron-Based-Manifestation-44f9d030-37f0-4f49-b2d7-e756b1f661ce)
     - [UN-INF (UNIF)](https://github.com/wansook/happydaymare-wiki/wiki/EN-UN-INF-UNIF-0f97d431-9fae-4384-93be-03b23f78f3a4)
     - [Ether Advanced Research Team - EART](https://github.com/wansook/happydaymare-wiki/wiki/EN-Ether-Advanced-Research-Team---EART-02be848c-e63a-4459-b208-c988ddf90b1b)
@@ -23,7 +37,14 @@
 ### 日本語
 
 - [Ainsoph](https://github.com/wansook/happydaymare-wiki/wiki/JA-Ainsoph-8341752b-3a66-4812-b5ce-6ea3d1cfe42f)
+  - [艦船](https://github.com/wansook/happydaymare-wiki/wiki/JA-%E8%89%A6%E8%88%B9-b9dbff78-1073-44d3-97af-8c55d12a3fbb)
+    - [Haderach級強襲艦（Haderach-class CAV）](https://github.com/wansook/happydaymare-wiki/wiki/JA-Haderach%E7%B4%9A%E5%BC%B7%E8%A5%B2%E8%89%A6-Haderach-class-CAV-04f7b6ce-4f06-4fb2-9c92-d263b415b420)
+  - [機体](https://github.com/wansook/happydaymare-wiki/wiki/JA-%E6%A9%9F%E4%BD%93-c838bcb1-51af-4ae5-8127-a12d508fa243)
+    - [AA-5ウォーデン（Warden）](https://github.com/wansook/happydaymare-wiki/wiki/JA-AA-5%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%87%E3%83%B3-Warden-2f42a4d2-c228-4975-908c-f22993a6d22a)
+  - [コラックス（Corax）](https://github.com/wansook/happydaymare-wiki/wiki/JA-%E3%82%B3%E3%83%A9%E3%83%83%E3%82%AF%E3%82%B9-Corax-e13a76e9-0ba8-4409-8b8f-eb4e7f056f38)
   - [世界観](https://github.com/wansook/happydaymare-wiki/wiki/JA-%E4%B8%96%E7%95%8C%E8%A6%B3-ded17649-7efd-4da3-b24c-04e660a57ee2)
+    - [その他](https://github.com/wansook/happydaymare-wiki/wiki/JA-%E3%81%9D%E3%81%AE%E4%BB%96-2d39af54-b456-4609-879b-dcdf907008da)
+    - [汎人類連邦宇宙軍（Human Federation Forces）](https://github.com/wansook/happydaymare-wiki/wiki/JA-%E6%B1%8E%E4%BA%BA%E9%A1%9E%E9%80%A3%E9%82%A6%E5%AE%87%E5%AE%99%E8%BB%8D-Human-Federation-Forces-8de0c097-e9f2-427b-8bcb-be2561020fae)
     - [E.B.M. (Etheron Based Manifestation)](https://github.com/wansook/happydaymare-wiki/wiki/JA-E-B-M-Etheron-Based-Manifestation-44f9d030-37f0-4f49-b2d7-e756b1f661ce)
     - [UN-INF(UNIF)](https://github.com/wansook/happydaymare-wiki/wiki/JA-UN-INF-UNIF-0f97d431-9fae-4384-93be-03b23f78f3a4)
     - [高等エーテル研究チーム - EART](https://github.com/wansook/happydaymare-wiki/wiki/JA-%E9%AB%98%E7%AD%89%E3%82%A8%E3%83%BC%E3%83%86%E3%83%AB%E7%A0%94%E7%A9%B6%E3%83%81%E3%83%BC%E3%83%A0---EART-02be848c-e63a-4459-b208-c988ddf90b1b)
@@ -33,7 +54,14 @@
 ### 简体中文
 
 - [Ainsoph](https://github.com/wansook/happydaymare-wiki/wiki/ZH-Ainsoph-8341752b-3a66-4812-b5ce-6ea3d1cfe42f)
+  - [舰船](https://github.com/wansook/happydaymare-wiki/wiki/ZH-%E8%88%B0%E8%88%B9-b9dbff78-1073-44d3-97af-8c55d12a3fbb)
+    - [Haderach级强袭舰（Haderach-class CAV）](https://github.com/wansook/happydaymare-wiki/wiki/ZH-Haderach%E7%BA%A7%E5%BC%BA%E8%A2%AD%E8%88%B0-Haderach-class-CAV-04f7b6ce-4f06-4fb2-9c92-d263b415b420)
+  - [机体](https://github.com/wansook/happydaymare-wiki/wiki/ZH-%E6%9C%BA%E4%BD%93-c838bcb1-51af-4ae5-8127-a12d508fa243)
+    - [AA-5 Warden](https://github.com/wansook/happydaymare-wiki/wiki/ZH-AA-5-Warden-2f42a4d2-c228-4975-908c-f22993a6d22a)
+  - [科拉克斯（Corax）](https://github.com/wansook/happydaymare-wiki/wiki/ZH-%E7%A7%91%E6%8B%89%E5%85%8B%E6%96%AF-Corax-e13a76e9-0ba8-4409-8b8f-eb4e7f056f38)
   - [世界观](https://github.com/wansook/happydaymare-wiki/wiki/ZH-%E4%B8%96%E7%95%8C%E8%A7%82-ded17649-7efd-4da3-b24c-04e660a57ee2)
+    - [其他](https://github.com/wansook/happydaymare-wiki/wiki/ZH-%E5%85%B6%E4%BB%96-2d39af54-b456-4609-879b-dcdf907008da)
+    - [泛人类联邦宇宙军（Human Federation Forces）](https://github.com/wansook/happydaymare-wiki/wiki/ZH-%E6%B3%9B%E4%BA%BA%E7%B1%BB%E8%81%94%E9%82%A6%E5%AE%87%E5%AE%99%E5%86%9B-Human-Federation-Forces-8de0c097-e9f2-427b-8bcb-be2561020fae)
     - [E.B.M. (Etheron Based Manifestation)](https://github.com/wansook/happydaymare-wiki/wiki/ZH-E-B-M-Etheron-Based-Manifestation-44f9d030-37f0-4f49-b2d7-e756b1f661ce)
     - [UN-INF(UNIF)](https://github.com/wansook/happydaymare-wiki/wiki/ZH-UN-INF-UNIF-0f97d431-9fae-4384-93be-03b23f78f3a4)
     - [高等以太研究团队 - EART](https://github.com/wansook/happydaymare-wiki/wiki/ZH-%E9%AB%98%E7%AD%89%E4%BB%A5%E5%A4%AA%E7%A0%94%E7%A9%B6%E5%9B%A2%E9%98%9F---EART-02be848c-e63a-4459-b208-c988ddf90b1b)
