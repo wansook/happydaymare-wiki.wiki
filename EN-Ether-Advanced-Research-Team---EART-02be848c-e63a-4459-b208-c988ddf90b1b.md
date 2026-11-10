@@ -45,10 +45,11 @@ To conduct field demonstrations and independent combat operations, EART is autho
 * **Hatherack-class assault ships × 2:** EART's principal motherships and mobile research platforms. Equipped with facilities for trial operation of E.B.M. cores, including the Bardo, the third ship of the class.
 * **Qīnglóng-class frigates × 4:** Highly maneuverable warships dedicated to escorting the assault ships, providing area air defense, and delivering close fire support.
 
-### Embarked Craft (10 Total)
+### Aircraft in Service
 
-* **AA-5-based experimental units × 5:** Experimental combat assets built on the Federation's standard AA-5 frame, with added high-output Ether power systems and tactical test modules. These include the XAA-5TS Sliver.
-* **ARC-2 Glass Moth reconnaissance craft × 5:** High-performance reconnaissance craft responsible for measuring Ether field distortions and providing long-range early warning in airspace where Corax appear.
+* AA-5-based experimental craft — The Federation's standard AA-5 frame with a high-output Ether power system and tactical test modules. Includes the XAA-5TS Sliver and other experimental craft.
+* ARC-2 Glass Moth reconnaissance craft — A high-performance scout that measures Ether field distortion and provides long-range early warning in areas where Corax appear. EART modified some equipment, so its ARC-2s differ from regular military aircraft.
+* AA-2
 
 ### Key Personnel
 

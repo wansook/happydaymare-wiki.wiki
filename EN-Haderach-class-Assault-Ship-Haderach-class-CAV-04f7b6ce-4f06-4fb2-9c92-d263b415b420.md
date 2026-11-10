@@ -2,6 +2,10 @@
 
 # Haderach-class Assault Ship (Haderach-class CAV)
 
+![](https://raw.githubusercontent.com/wiki/wansook/happydaymare-wiki/assets/d3bef9b27b7491dbd23657d2b13f76044c667bd12561edde2640dea2b03c2be6.png " =1672x941")
+
+![](https://raw.githubusercontent.com/wiki/wansook/happydaymare-wiki/assets/b0fa29d273b936972bab94e32950378bf18dcb27e0e21d90a6510fc9b15a662d.png " =1254x1254")
+
 The **Haderach-class assault ship** is a class of high-performance, special-purpose warships built in limited numbers by the Human Federation for high-risk strategic missions and service as experimental platforms for advanced technology. A defining feature of the class is the operational deployment of high-performance Etheron technology throughout its systems. CAV-65 Bardo and CAV-66 Pharos, in particular, received **additional special modifications**, with EART participating from the early stages of construction.
 
 ### **Manufacturers & Developers**
@@ -24,13 +28,13 @@ Given its highly specialized and experimental nature, the Haderach class was dev
 
 ### **Technical Features**
 
-* **Platform optimized for special missions:** Equipped with navigation and combat systems that exceed those of standard ship classes, these vessels conduct high-risk strategic operations such as reconnaissance, raids, and extended survival missions. They are designed for greater maneuverability and survivability than other ships. In fleet engagements or ordinary special operations, however, they are regarded as expensive experimental vessels with no particular advantage; construction continues under pressure from Federation command.
+* **Platform optimized for special missions** — The class scales concepts from individual craft up to a full-sized ship. Its advanced navigation and combat systems surpass standard classes and support high-risk reconnaissance, raids and extended survival missions. It was designed from the outset to operate alone, with greater maneuverability and survivability than other vessels. Fleet and routine special operations offer little to justify the cost of these experimental ships, but Federation command continues to push for their construction.
 * **Advanced Etheron technology experimental hub (specific to EART-assigned ships):** EART's ships, Bardo and Pharos, use the vessels themselves as testbeds for Etheron-based technology. They specialize in dedicated hangar and launch systems for experimental fighters such as the XAA-5TS Sliver, and in integrating special Etheron-based equipment, including E.B.M. units.
 
 ### **Specifications**
 
 * **Class:** Carrier Assault Vessel / Special Operations Vessel
-* **Length:** Approximately 220m
+* **Length** — Approx. 240 m
 * **Mass:** Approximately 750,000 tonnes (standard combat configuration)
 * **Power sources:** Two main Etheron cores and two auxiliary plasma reactors
 * **Propulsion:**
@@ -49,7 +53,7 @@ Given its highly specialized and experimental nature, the Haderach class was dev
   * **CIWS turrets:** Supports bonding of 8–12 units, optimized for intercepting fast-approaching missiles and small fighters.
   * **Energy shield projectors:** Supports bonding of 3–5 units, increasing protection by forming powerful local shields over specific sections of the hull.
   * **Special weapon pods:** Various tactical modules can be bonded to tailor armament to the mission, including Etheron-based experimental weapons developed by EART and strategic missile pods.
-* **E.B.M. system:** One early-demonstration tactical Etheron defensive manifester (bow)
+* **E.B.M. system** — One early-demonstration tactical Etheron defensive manifester at the bow. The exact equipment varies by ship.
 * **Defensive systems:** Reinforced composite armor and multiple Etheron field generators.
 * **Sensors and communications:** Ultra-long-range Etheron scanner (optimized for detecting unknown phenomena) and a non-local communications system (linked to EART's special network).
 * **Embarked capacity:**
