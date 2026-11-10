@@ -52,6 +52,6 @@ The modular design allows carrier and transport modules to be swapped around a c
 
 ### **Operational History**
 
-* **Early role (2190s–2240s)** — After high-mass warp gate technology matured, the class helped establish early interstellar colonies, carried supplies in bulk, and supported Federation expeditions. True to the name Hermes, it helped open and maintain early interstellar routes.
+* **Early role (2190s–2240s)** — After high-mass warp gate technology matured, the class helped establish early interstellar colonies, carried supplies in bulk, and supported Federation expeditions. It played an important role in opening and maintaining early interstellar routes.
 * **Retirement and civilian service (2250s onward)** — As system autonomy took hold after 2245 and newer classes such as the Qīnglóng entered service, the ships gradually became obsolete. In the mid-2250s the Pan-Human Federation military retired the class and sold it to civilian firms for large construction projects, mining and long-distance logistics.
-* **Return to service during the Corax invasion (2289 onward)** — In 2289 the Corax invaded Antioch, the 34th star system, and inflicted devastating losses on Federation forces. Retired Hermes-class carriers were urgently requisitioned and reorganized as makeshift drone carriers.
+* **Return to service during the Corax invasion (2289 onward)** — In 2289 the Corax invaded Antioch, the 34th star system, and inflicted devastating losses on Federation forces. Retired Collie-class carriers were urgently requisitioned and reorganized as makeshift drone carriers.

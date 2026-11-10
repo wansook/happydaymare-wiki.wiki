@@ -6,7 +6,7 @@
 
 ## Related Documents
 
-* Lore Hub (private document) · Aircraft and Ship Registry (private document) · [Hermes-class Carrier](https://github.com/wansook/happydaymare-wiki/wiki/EN-Collie-class-Carrier-Collie-class-CUV-e2e09879-6d8a-4a8a-8221-6b20472e340f) · Charon-class Logistics Carrier (private document) · E.B.M. (private document) · Corporations (private document)
+* Lore Hub (private document) · Aircraft and Ship Registry (private document) · [Collie-class Carrier](https://github.com/wansook/happydaymare-wiki/wiki/EN-Collie-class-Carrier-Collie-class-CUV-e2e09879-6d8a-4a8a-8221-6b20472e340f) · Charon-class Logistics Carrier (private document) · E.B.M. (private document) · Corporations (private document)
 
 ![](https://raw.githubusercontent.com/wiki/wansook/happydaymare-wiki/assets/aac423ac3d86cd9225b2a563dc74257ad2daa72c6823c28e1988468591fea421.png " =627x453")
 
@@ -16,7 +16,7 @@ The **Astraea-class assault carrier** is a large multipurpose warship built for 
 
 * **Era** — A strategic **expeditionary and landing** asset in development since before the 2280s. As disputes over autonomy intensified, retaking star systems and fighting for strongholds became design requirements.
 * **Development background** — Elysium drew on its **colony and infrastructure** work to develop the well dock and troop modules. The ship also hosted trials of large-scale R-Lock and E.B.M. systems.
-* **Turning point** — After the Corax invasion, the class remained central to **ground force projection** in the core defense region. Alongside Hermes and Charon, it forms part of a layered force projection doctrine.
+* **Turning point** — After the Corax invasion, the class remained central to **ground force projection** in the core defense region. Alongside the Collie and Charon classes, it forms part of a layered force projection doctrine.
 
 ### **Manufacturers & Developers**
 

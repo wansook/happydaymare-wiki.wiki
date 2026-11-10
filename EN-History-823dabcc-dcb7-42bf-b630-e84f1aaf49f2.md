@@ -103,7 +103,7 @@
 
 * Administrative AI begins exhibiting anomalies in System 34, Antioch.
 * The anomalies spread through closed military networks, and freeze measures (E38) take effect.
-* Bloc-specific modifications of common hulls—the AA-5, Qīnglóng class, and Hermes class—are adopted as standards for full-scale war.
+* Bloc-specific modifications of common hulls—the AA-5, Qīnglóng class, and Collie class—are adopted as standards for full-scale war.
 * Numerous cases of advanced combat AI derangement are reported, making fleet-level AI reset rotations mandatory.
 
 ### 2290
